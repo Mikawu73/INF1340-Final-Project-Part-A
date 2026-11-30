@@ -1,0 +1,96 @@
+{
+  "generated_at": "2026-11-30T12:49:07-05:00",
+  "analysis_years": [
+    2023,
+    2024,
+    2025
+  ],
+  "sources": [
+    {
+      "file": "Neighbourhood_Crime_Rates_Open_Data_5187007239983414201.csv",
+      "sha256": "21f0b84fa7cc0390b5043d7971bbf65f4cfe13228870d2f06bf56784887488af",
+      "bytes": 317424
+    },
+    {
+      "file": "HATE_CRIME_OPEN_DATA_-1768225117781365955.csv",
+      "sha256": "61377f105ebd5625939b1ef08758ab34e8dd9f7463c8448a32d3aaed06b3c48a",
+      "bytes": 463208
+    }
+  ],
+  "input_crime_rows": 158,
+  "input_hate_rows": 2041,
+  "original_missing_cells": {
+    "crime": 0,
+    "hate": {
+      "RACE_BIAS": 1432,
+      "ETHNICITY_BIAS": 1794,
+      "LANGUAGE_BIAS": 2037,
+      "SEXUAL_ORIENTATION_BIAS": 1748,
+      "GENDER_BIAS": 1929,
+      "RELIGION_BIAS": 1073
+    }
+  },
+  "unique_neighbourhoods": 158,
+  "duplicate_hate_events_removed": 0,
+  "cleaned_hate_records": 2041,
+  "unassignable_hate_records": 32,
+  "unassignable_hate_records_in_analysis_period": 8,
+  "geocoded_hate_events_in_analysis_period": 1040,
+  "zero_hate_neighbourhoods_in_analysis_period": 11,
+  "whitespace_cells_trimmed_hate": 179,
+  "sexual_orientation_label_cells_normalized": 49,
+  "population_derivation_max_cross_category_spread_residents": 0.003636022927821614,
+  "population_derivation_max_rounding_error_residents": 0.0012040428700856864,
+  "population_2025_max_difference_from_supplied": 0,
+  "occurrence_date_range": [
+    "2014-08-01",
+    "2025-12-29"
+  ],
+  "reported_date_range": [
+    "2018-01-02",
+    "2025-12-31"
+  ],
+  "rank_method": "descending competition (1,2,2,4), no rounding before ranking",
+  "upper_outliers_retained": {
+    "violence_raw": {
+      "upper_fence": 1594.8327738444018,
+      "flagged_ids": [
+        73,
+        78,
+        79,
+        160,
+        168,
+        170
+      ],
+      "decision": "Retain all: high observed values are central to the ranking question, not proven data errors"
+    },
+    "hate_crime_raw": {
+      "upper_fence": 27.97622147938958,
+      "flagged_ids": [
+        31,
+        33,
+        34,
+        36,
+        66,
+        69,
+        79,
+        88,
+        95,
+        168,
+        169,
+        170
+      ],
+      "decision": "Retain all: high observed values are central to the ranking question, not proven data errors"
+    }
+  },
+  "checks_passed": [
+    "158 unique official IDs",
+    "nonnegative numeric values",
+    "date/year consistency",
+    "event identifier uniqueness/conflict check",
+    "neighbourhood name/ID match",
+    "cross-category population denominator consistency",
+    "2025 supplied population reconciliation",
+    "recent hate counts reconcile to eligible unique events"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "target": "assault_rate_per_100k",
+  "feature": "previous_assault_rate_per_100k",
+  "intercept": 46.36315419716402,
+  "slope": 0.9553935859300938,
+  "train_target_years": [
+    2015,
+    2024
+  ],
+  "test_target_year": 2025,
+  "n_train": 1580,
+  "n_test": 158,
+  "prediction_clipping": false,
+  "hyperparameter_tuning": false
+}

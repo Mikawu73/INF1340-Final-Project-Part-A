@@ -1,0 +1,51 @@
+{
+  "n_neighbourhoods": 158,
+  "analysis_years": [
+    2023,
+    2024,
+    2025
+  ],
+  "spearman_assault_hate": 0.307705303214517,
+  "top40_violence_size": 40,
+  "top40_hate_size": 40,
+  "overlapping_top40": 18,
+  "zero_hate_neighbourhoods": 11,
+  "assignable_hate_events_2023_2025": 1040,
+  "unassignable_hate_events_2023_2025": 8,
+  "holdout": {
+    "lagged_ols": {
+      "mae": 102.15048210717539,
+      "rmse": 146.4453214965776,
+      "r2": 0.9166469459665569
+    },
+    "previous_year_baseline": {
+      "mae": 101.33254174341134,
+      "rmse": 143.51734342290524,
+      "r2": 0.9199466912439966
+    }
+  },
+  "model": {
+    "target": "assault_rate_per_100k",
+    "feature": "previous_assault_rate_per_100k",
+    "intercept": 46.36315419716402,
+    "slope": 0.9553935859300938,
+    "train_target_years": [
+      2015,
+      2024
+    ],
+    "test_target_year": 2025,
+    "n_train": 1580,
+    "n_test": 158,
+    "prediction_clipping": false,
+    "hyperparameter_tuning": false
+  },
+  "handoff_csv_sha256": "fb5eb30b8953d31ce77a91796405ba2ccc782b73153af7bc54709d52418df625",
+  "software": {
+    "python": "3.12.14",
+    "pandas": "2.2.3",
+    "numpy": "2.3.5",
+    "scipy": "1.17.0",
+    "scikit-learn": "1.8.0",
+    "matplotlib": "3.10.8"
+  }
+}

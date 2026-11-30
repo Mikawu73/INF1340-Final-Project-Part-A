@@ -1,0 +1,6 @@
+﻿comparison,x,y,n,spearman_rho
+assault_rate_vs_hate_rate,violence_raw,hate_crime_raw,158,0.307705303214517
+population_vs_hate_count,population_2025,hate_crime_count_2023_2025,158,0.35493322881314704
+population_vs_hate_rate,population_2025,hate_crime_raw,158,0.028702972943605652
+hate_rate_vs_count_rank,rank_hate_crime,rank_hate_crime_count,158,0.9312536890999764
+hate_occurrence_vs_reported_rank,rank_hate_crime,rank_hate_crime_reported_year,158,0.9997656507983853
